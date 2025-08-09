@@ -1,0 +1,48 @@
+// Filename: main.dot
+// This file defines the global settings and the root node for the mind map.
+
+digraph HCI_MindMap {
+    // --- Global Settings ---
+    graph [
+        fontname="Helvetica",
+        fontsize=14, // Sets a base font size that can influence labels if not overridden
+        rankdir=LR, // Horizontal layout for better spreading in dot engine
+        splines=polyline, // Switches to straight polyline edges for clearer entity-relationship mappings
+        overlap=scale, // Scales the graph to reduce node overlaps
+        nodesep=0.5, // Increased spacing between nodes on the same rank for better clarity
+        ranksep=1.5, // Increased spacing between ranks/levels for a more open feel
+        concentrate=true, // Merges edges where possible to reduce clutter
+        bgcolor="transparent" // Sets the background to black for a dark theme
+    ];
+    node [
+        shape=box,
+        style="rounded,filled", // Removes bold to eliminate borders
+        fillcolor="blue:purple", // Gradient fill from blue to purple for nodes
+        fontsize=14, // Larger text for readability
+        fontname="Helvetica-bold", // Bolder font for emphasis
+        fontcolor="white", // White text for visibility on dark gradient background
+        color="none" // No border color to remove borders entirely
+    ];
+    edge [
+        fontname="Helvetica",
+        color="white", // White edges for contrast on dark background
+        penwidth=3.0, // Thicker edges for better visibility and a bolder appearance
+        arrowhead="normal", // Closed arrow style for a more professional, directed feel
+        arrowsize=1.0, // Standard arrow size for balance
+        fontcolor="white", // White color for edge labels (entity relationships text)
+        fontsize=12 // Font size for edge labels to ensure visibility
+    ];
+
+    // --- Root Node ---
+    "Human Computer Interaction" [
+        shape=ellipse,
+        fillcolor="blue:purple", // Gradient fill from blue to purple for the root node
+        fontsize=18, // Even larger font for the central node
+        fontname="Helvetica-bold",
+        fontcolor="white", // White text for visibility on dark gradient background
+        width=2.0, // Wider node for prominence
+        height=1.0,
+        color="none" // No border color to remove borders entirely
+    ];
+
+    // The content from lecture_X.dot files will be added after this...
